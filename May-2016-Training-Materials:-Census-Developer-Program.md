@@ -10,7 +10,7 @@ This section provides slides, videos, and more that you can download and share w
 * Data Science 101 Workshop.  A 90 minute workshop session delivered at the Open Data Science East Conference.  In particular there are two great examples that show you how to build a visualization with Census data, and also how to get up and running with R and Census.  
 * Stickers! At the SDC conference we handed out some fun laptop stickers.  There have been multiple requests for re-prints, so I am providing the raw images (high-res) and suggested instructions on printing. 
 
-**2.  Ways to Get Involved**
+**Ways to Get Involved**
 
 ***
 
