@@ -14,9 +14,9 @@ This section provides slides, videos, and more that you can download and share w
 
 ***
 
-Here are a few suggestions on how to get involved. 
+Here are two suggestions to engage developers: 
 
-* [National Day of Civic Hacking, June 4th.](https://www.codeforamerica.org/events/national-day-2016)  This once a year event is happening simultaneously in cities across the country - and is a great way to get more familiar with the civic developer movement.  You are more than welcome to participate in a local event in your city, and get to know this audience better.  In addition, to see an example event that is being coordinated by the US Census Bureau (led by Logan Powell) you can see information here: [DC Hack for Change.](https://hackforchangedc.splashthat.com/)
-* Connect us with Data Users.  We are striving to better understand this audience of data users.  If you know software developers / data scientists that use Census data in your area and would be willing to give us feedback - I’d be happy to talk them.  
+* [Attend the National Day of Civic Hacking, June 4th.](https://www.codeforamerica.org/events/national-day-2016)  This once a year event is happening simultaneously in cities across the country - and is a great way to get more familiar with the civic developer movement.  You are more than welcome to participate in a local event in your city, and get to know this audience better.  In addition, to see an example event that is being coordinated by the US Census Bureau (led by Logan Powell) you can see information here: [DC Hack for Change.](https://hackforchangedc.splashthat.com/)
+* Connect the Census Developer Program team with Data Users.  We are striving to better understand this audience of data users.  If you know software developers / data scientists that use Census data in your area and would be willing to give us feedback - we’d be happy to talk them.  
 
 
