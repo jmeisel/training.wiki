@@ -1,0 +1,1 @@
+This training site is intended to share presentations and demos about the Census Developer Program.  The materials have been made publicly available for use by Data Dissemination Specialists, State Data Centers, Code for America Brigades, and other civic groups to 
