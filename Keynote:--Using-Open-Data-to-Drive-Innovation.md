@@ -1,1 +1,0 @@
-The following keynote presentation was delivered by Census Director John H. Thompson at the Open Data Science East Conference in May 2016.  
