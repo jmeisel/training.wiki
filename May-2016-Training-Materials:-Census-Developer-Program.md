@@ -1,4 +1,7 @@
 **New and Updated Resources for Developers**
+
+***
+
 This section provides slides, videos, and more that you can download and share with developers that are interested in Census data.  
 
 * Intro to CitySDK Tutorial.  A quick 5 minute tour with talking points, that you can use as a primer to get up to speed on the CitySDK.  Feel free to download the materials and share with colleagues or developers in your area.
@@ -8,6 +11,9 @@ This section provides slides, videos, and more that you can download and share w
 * Stickers! At the SDC conference we handed out some fun laptop stickers.  There have been multiple requests for re-prints, so I am providing the raw images (high-res) and suggested instructions on printing. 
 
 **2.  Ways to Get Involved**
+
+***
+
 Here are a few suggestions on how to get involved. 
 
 * National Day of Civic Hacking this weekend, June 4th.  This once a year event is happening simultaneously in cities across the country - and is a great way to get more familiar with the civic developer movement.  You are more than welcome to participate in a local event in your city, and get to know this audience better:  <link>.  Furthermore, to see an example event that is being coordinated by the US Census Bureau (led by Logan Powell) you can see information on the DC event here:  <link>.
