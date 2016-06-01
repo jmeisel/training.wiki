@@ -1,1 +1,0 @@
-The following 2-slides were used to explain a few options for both API access and download Census transportation at the Uber "Hack the Last Mile" event.
