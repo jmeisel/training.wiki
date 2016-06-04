@@ -4,6 +4,7 @@
 
 This section provides slides, videos, and more that you can download and share with developers that are interested in Census data.  
 
+* [Census Tech Support for National Day of Civic Hacking 2016.](https://gitter.im/uscensusbureau/citysdk/NDoCH-16) We have members of the CitySDK available to support teams building apps on the National Day of Civic Hacking.  Feel free to jump onto the Gitter chat channel.
 * [Intro to CitySDK Video.](https://www.youtube.com/watch?v=yEx-T24l_tE&feature=youtu.be)  A quick 5 minute tour available on the Census YouTube channel that explains the core features of the CitySDK.  Learn about making a query, discovering API variables, and more.  (note:  captioning is being added to this video, and link may change over the next few days. The final link will be available under the Census YouTube channel)
 * [Stats in Action - Arjuna Solutions.](https://www.youtube.com/channel/UCQP2vGchSQr_U81ID-E7DHQ)  A short video showing how a data analytics start-up uses CitySDK, and how it helped save significant time in delivering solutions for their clients. 
 * [Keynote Presentation: Using Open Data to Drive Innovation.](https://cdn.rawgit.com/jmeisel/Census-Data-Science-Workshop/master/Slides/Open%20Data%20Science%20East%20Keynote_May%202016%20Final.pptx)  A 30-minute presentation from the Census Director John Thompson, that describes some of the exciting work we are doing at the bureau.  This deck is intended for an audience of software developers / data scientists, and has detailed talking points in the slide notes. 
