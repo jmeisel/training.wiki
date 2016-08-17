@@ -152,7 +152,7 @@ http://citysdk.commerce.gov/citysdk
 }
 ```
 
-# II. Client-side Javascript library
+# 2. Client-side Javascript library
 
 For client-side only apps, a Javascript library is provided that is expanded by modules which call on various APIs. Each module essentially adds a new data source for scripting to consume. The core library (citysdk.js) includes some basic utility functions that return coordinates for state capitals, etc.
 
