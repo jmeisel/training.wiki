@@ -187,11 +187,11 @@ The location can be defined by coordinates (latitude/longiture), state, zipcode,
 **Select Variables**
 The variables determine what data points are returned by the request. For census modules many of the most common variables have been aliased for easier use. You can use either the aliases or the variable names.
 
-**Choose Geographic **
+**Choose Geographic**
 Grouping / Level
 Choose what geographic level of data desired. For example, selecting “state” along with the coordinates of Richmond, VA will return data for the state of Virginia. Optionally you can include the sublevel which will include the next unit down (in the previous example, selecting sublevel when requesting a state will also include county).
 
-**The Completed Request **
+**The Completed Request**
 
 ```
 <script>
