@@ -164,3 +164,17 @@ Add the script libraries to the page. You will need the CitySDK core and then an
 <script src="https://cdn.rawgit.com/uscensusbureau/citysdk/Release1.1/js/citysdk.js"></script>
 <script src="https://cdn.rawgit.com/uscensusbureau/citysdk/Release1.1/js/citysdk.census.js"></script>
 ```
+
+Note:  jQuery is also a required.
+
+## 2.2 Enable the Library(s)
+
+Make sure you have a Census API key, you may request one [here](http://api.census.gov/data/key_signup.html).
+
+```
+<script>
+        var sdk = new CitySDK(); //Create the CitySDK Instance
+        census = sdk.modules.census; //Create an instance of the module
+        census.enable("API-KEY"); //Enable the module with the api key
+</script>
+```
