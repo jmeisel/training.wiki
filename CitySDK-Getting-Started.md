@@ -2,7 +2,7 @@ This doc explains the two approaches offered by the CitySDK:
 * 1. Node API.  Supports any language of choice or cURL to retrieve data.  
 * 2. Client-side Javascript library.  Used for client-side apps (running in the browser).  
 
-Both methods require a Census API key. If you do not have an API key, you may request one [here](http://api.census.gov/data/key_signup.html)
+Both methods require a Census API key. If you do not have an API key, you may request one [here](http://api.census.gov/data/key_signup.html).
 
 # 1. Node API
 
