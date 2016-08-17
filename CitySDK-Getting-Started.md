@@ -178,3 +178,34 @@ Make sure you have a Census API key, you may request one [here](http://api.censu
         census.enable("API-KEY"); //Enable the module with the api key
 </script>
 ```
+
+## 2.3 Create the Request
+
+**Define Location**
+The location can be defined by coordinates (latitude/longiture), state, zipcode, or address. Generally coordinate points are optimal and fastest.
+
+**Select Variables**
+The variables determine what data points are returned by the request. For census modules many of the most common variables have been aliased for easier use. You can use either the aliases or the variable names.
+
+**Choose Geographic **
+Grouping / Level
+Choose what geographic level of data desired. For example, selecting “state” along with the coordinates of Richmond, VA will return data for the state of Virginia. Optionally you can include the sublevel which will include the next unit down (in the previous example, selecting sublevel when requesting a state will also include county).
+
+**The Completed Request **
+
+```
+<script>
+    var request = {
+        "level": "state",
+        "state": "AK",
+        "sublevel": true,
+        "variables": [
+            "B24124_407E",
+            "age",
+            "commute_time",
+            "commute_time_carpool",
+            "commute_time_other"
+        ]
+    }
+</script>
+```
