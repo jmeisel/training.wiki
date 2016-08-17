@@ -12,7 +12,7 @@ Once you have acquired an API key, it needs to be included in the [basic auth he
 Authorization: Basic <your_api_key>
 ```
 
-## 1.1  Example with cURL**
+## 1.1  Example with cURL
 
 ```
 curl --user yourApiKey: http://citysdk.commerce.gov
