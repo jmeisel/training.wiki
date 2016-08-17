@@ -156,3 +156,11 @@ http://citysdk.commerce.gov/citysdk
 
 For client-side only apps, a Javascript library is provided that is expanded by modules which call on various APIs. Each module essentially adds a new data source for scripting to consume. The core library (citysdk.js) includes some basic utility functions that return coordinates for state capitals, etc.
 
+## 2.1  Add the Library
+
+Add the script libraries to the page. You will need the CitySDK core and then any modules you wish to use. This example will use the Census Module.
+
+```
+<script src="https://cdn.rawgit.com/uscensusbureau/citysdk/Release1.1/js/citysdk.js"></script>
+<script src="https://cdn.rawgit.com/uscensusbureau/citysdk/Release1.1/js/citysdk.census.js"></script>
+```
