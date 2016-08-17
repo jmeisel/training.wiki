@@ -1,11 +1,10 @@
-# CitySDK Node API
+The CitySDK offers two approaches:
+* Approach 1: Node API.  Supports any language of choice or cURL to retrieve data.  
+* Approach 2: Client-side Javascript library.  Used for client-side apps (running in the browser).  
 
-This project is a port of the CitySDK Javascript version which could only be used in the client side (browsers).
+Both methods require a Census API key. If you do not have an API key, you may request one. [Request API Key](http://api.census.gov/data/key_signup.html)
 
-Now, users can use the language of their choice or use cURL to retreive data using [CitySDK](http://uscensusbureau.github.io/citysdk/).
-
-## API key required
-All requests require an API key. If you do not have an API key, you may request one. [Request API Key](http://api.census.gov/data/key_signup.html)
+# Approach 1:  Node API
 
 Once you have acquired an API key, it needs to be included in the [basic auth header](https://en.wikipedia.org/wiki/Basic_access_authentication) of every request.
 
@@ -152,3 +151,8 @@ http://citysdk.commerce.gov/citysdk
   ]
 }
 ```
+
+# Approach 2: Client-side Javascript library
+
+For client-side only apps, a Javascript library is provided that is expanded by modules which call on various APIs. Each module essentially adds a new data source for scripting to consume. The core library (citysdk.js) includes some basic utility functions that return coordinates for state capitals, etc.
+
