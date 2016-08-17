@@ -229,3 +229,6 @@ Make the request and use a callback to utilize the response.
 
 </script>
 ```
+## 2.5 See It In Action
+
+Go to Guides >> Interactive Query Builder to explore different datasets, practice making requests, map the data, or download as a CSV.  
