@@ -1,10 +1,10 @@
-The CitySDK offers two approaches:
-* Approach 1: Node API.  Supports any language of choice or cURL to retrieve data.  
-* Approach 2: Client-side Javascript library.  Used for client-side apps (running in the browser).  
+This doc explains the two approaches offered by the CitySDK:  
+* 1. Node API.  Supports any language of choice or cURL to retrieve data.  
+* 2. Client-side Javascript library.  Used for client-side apps (running in the browser).  
 
 Both methods require a Census API key. If you do not have an API key, you may request one [here](http://api.census.gov/data/key_signup.html)
 
-# Approach 1:  Node API
+# 1. Node API
 
 Once you have acquired an API key, it needs to be included in the [basic auth header](https://en.wikipedia.org/wiki/Basic_access_authentication) of every request.
 
@@ -12,7 +12,7 @@ Once you have acquired an API key, it needs to be included in the [basic auth he
 Authorization: Basic <your_api_key>
 ```
 
-**Example with cURL**
+## 1.1  Example with cURL**
 
 ```
 curl --user yourApiKey: http://citysdk.commerce.gov
@@ -20,7 +20,7 @@ curl --user yourApiKey: http://citysdk.commerce.gov
 
 **Note:** leave the `password` field empty.
 
-## Endpoints
+## 1.2  Endpoints
 
 **Base URL:** http://citysdk.commerce.gov
 
@@ -32,7 +32,7 @@ curl --user yourApiKey: http://citysdk.commerce.gov
 | `/census/alias-to-variable` | `GET` | Comma separated aliases. Example: `?aliases=income,population` | Returns a map of alias -> variable for the given parameter values |
 | `/census/variable-to-alias` | `GET` | Comma separated variables. Example: `?variables=P0010001,P0110022` | Returns a map of variable -> alias for the given parameter values |
 
-## The Request Object
+## 1.3  The Request Object
 
 The request object you send using the POST method is just JSON.
 
@@ -50,7 +50,7 @@ The request object you send using the POST method is just JSON.
 | `year` | [`Number`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Number_type) | Example: `2010` | Specifies the year of the API to use. Defaults to the most recent year. |
 | `variables` | [`Array`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) | `[]` | An array of strings specifying which variables to query. One can specify an aliased variable (see variable aliases) or a specific ACS variable code (e.g. "B01003_001E"). If this array is not specified, the SDK will simply geocode the location into Census FIPS codes. A list of all ACS variables is available on the Census's developer portal or via the SDK's getACSVariableDictionary method. |
 
-## Examples
+## 1.4  Examples
 
 **Requesting GeoJSON and Census data using Python**
 
@@ -152,7 +152,7 @@ http://citysdk.commerce.gov/citysdk
 }
 ```
 
-# Approach 2: Client-side Javascript library
+# II. Client-side Javascript library
 
 For client-side only apps, a Javascript library is provided that is expanded by modules which call on various APIs. Each module essentially adds a new data source for scripting to consume. The core library (citysdk.js) includes some basic utility functions that return coordinates for state capitals, etc.
 
@@ -167,7 +167,7 @@ Add the script libraries to the page. You will need the CitySDK core and then an
 
 Note:  jQuery is also a required.
 
-## 2.2 Enable the Library(s)
+## 2.2  Enable the Library(s)
 
 Make sure you have a Census API key, you may request one [here](http://api.census.gov/data/key_signup.html).
 
@@ -179,7 +179,7 @@ Make sure you have a Census API key, you may request one [here](http://api.censu
 </script>
 ```
 
-## 2.3 Create the Request
+## 2.3  Create the Request
 
 **Define Location**
 
@@ -212,7 +212,7 @@ Choose what geographic level of data desired. For example, selecting “state”
 </script>
 ```
 
-## 2.4 Submit the Request
+## 2.4  Submit the Request
 
 Make the request and use a callback to utilize the response.
 
@@ -229,6 +229,6 @@ Make the request and use a callback to utilize the response.
 
 </script>
 ```
-## 2.5 See It In Action
+## 2.5  See It In Action
 
 Go to Guides >> Interactive Query Builder to explore different datasets, practice making requests, map the data, or download as a CSV.  
