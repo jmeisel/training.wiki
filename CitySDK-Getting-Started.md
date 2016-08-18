@@ -28,9 +28,7 @@ curl --user yourApiKey: http://citysdk.commerce.gov
 
 | Path | Method | Request Data | Description |
 | :--- | :--- | :--- | :--- |
-| `/census/geo` | `POST` | `JSON` [Request object](http://uscensusbureau.github.io/citysdk/guides/censusModule.html#theRequestObjectInDetail) | Returns GeoJSON data
-| `/census/api` | `POST` | `JSON` [Request object](http://uscensusbureau.github.io/citysdk/guides/censusModule.html#theRequestObjectInDetail) | Returns GeoJSON with Census data |
-| `/census/aliases` | `GET` |  | Returns a map of alias -> variable |
+| `/` | `POST` | `JSON` [Request object](http://uscensusbureau.github.io/citysdk/guides/censusModule.html#theRequestObjectInDetail) | Evaluates request and returns either GeoJSON data or GeoJSON with Census data
 | `/census/alias-to-variable` | `GET` | Comma separated aliases. Example: `?aliases=income,population` | Returns a map of alias -> variable for the given parameter values |
 | `/census/variable-to-alias` | `GET` | Comma separated variables. Example: `?variables=P0010001,P0110022` | Returns a map of variable -> alias for the given parameter values |
 
