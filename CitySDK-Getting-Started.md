@@ -117,7 +117,7 @@ print response.json()
 curl --user yourApiKey: -X POST \
 -H "Content-Type: application/json" \
 -d '{"lat": 38.9047, "lng": -77.0164, "level": "state", "variables": ["income", "population"]}' \
-http://citysdk.commerce.gov/citysdk
+http://citysdk.commerce.gov/
 ```
 
 **Result data**
